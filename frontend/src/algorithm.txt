@@ -1,0 +1,7 @@
+1.create a navbar components and include a sign In button. NB all images and icons are in assets.js file.
+2.create products section section to display diff types of products
+3.create a Pages folder and inside it, create Cart, Home and PlaceOder folders.
+    Cart folder to display cart items
+    Home folder to display home page
+    PlaceOrder folder to display information about user ie users address to place order
+4.Create ShowContext folder to display images of furnitures or the products in the browser
